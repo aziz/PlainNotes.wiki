@@ -1,0 +1,2 @@
+- Brain as plain text not gzip!
+- Centralized Task Manager with central archiving to make querying the past performance easier
