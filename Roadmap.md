@@ -1,5 +1,5 @@
 #### Note Management:
-- Brain as plain text not gzip!
+- [x] Brain as plain text not gzip!
 - Encryption for notes
 
 #### Task Management:
