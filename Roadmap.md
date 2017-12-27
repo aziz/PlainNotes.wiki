@@ -11,3 +11,6 @@
 
 #### Color Schemes
 - A build script to generate color schemes from a config file
+
+### Search
+The ability to search through notes / jotter would be great.
